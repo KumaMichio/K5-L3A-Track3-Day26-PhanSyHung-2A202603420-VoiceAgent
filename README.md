@@ -154,7 +154,9 @@ src/voice_agent/
 ├── services.py    # factory STT / LLM / TTS / VAD theo provider
 ├── bot.py         # pipeline Pipecat + transcript
 ├── evaluation.py  # đánh giá retrieval offline
-└── cli.py         # voice-agent check | ask | eval | run | submission-check
+├── latency.py     # thống kê latency từng lượt (mean, p90) — bài nâng cao C
+├── observers.py   # LatencyObserver: ghi latency từng lượt vào transcript
+└── cli.py         # voice-agent check | ask | eval | run | latency | submission-check
 knowledge/faq.md   # tài liệu — bạn thay bằng domain của mình
 eval/questions.json
 ARCHITECTURE.md    # bạn hoàn thiện

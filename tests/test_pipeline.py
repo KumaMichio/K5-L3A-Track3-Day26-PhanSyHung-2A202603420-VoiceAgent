@@ -91,3 +91,9 @@ def test_system_prompt_enforces_voice_and_grounding(base_env):
     assert "Mai" in prompt
     assert SEARCH_KNOWLEDGE in prompt
     assert "markdown" in prompt
+
+
+def test_system_prompt_rejects_irrelevant_hits(base_env):
+    """Keyword search có thể trả found=true cho câu gần domain; prompt phải chặn việc bịa."""
+    prompt = build_system_prompt(load_config(base_env))
+    assert "found=true nhưng không mục" in prompt

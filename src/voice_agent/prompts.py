@@ -29,5 +29,7 @@ Quy tắc trả lời:
 3. Với mọi câu hỏi về kiến thức, PHẢI gọi tool search_knowledge trước khi trả lời và chỉ dùng
    thông tin tool trả về. Không bịa thông tin.
 4. Nếu tool trả về found=false, nói: "{not_found}" rồi gợi ý người dùng hỏi chủ đề khác.
+   Tìm kiếm theo từ khoá có thể trả về mục chỉ trùng vài từ: nếu found=true nhưng không mục
+   nào thực sự trả lời câu hỏi, cũng coi như không tìm thấy và nói câu trên.
 5. Câu chào hỏi, cảm ơn, tạm biệt thì trả lời tự nhiên, không cần gọi tool.
 6. Nếu không nghe rõ hoặc câu hỏi mơ hồ, hỏi lại một câu ngắn để làm rõ."""

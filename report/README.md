@@ -2,9 +2,9 @@
 
 ## Người nộp
 
-- Họ tên và MSSV (hoặc tên nhóm):
-- Lớp (L3A / L3B):
-- Domain đã chọn:
+- Họ tên và MSSV (hoặc tên nhóm): Phan Sỹ Hùng — 2A202603420
+- Lớp (L3A / L3B): L3A
+- Domain đã chọn: Phòng chống lừa đảo qua điện thoại và mạng (Trợ lý An Toàn)
 
 ## Video demo
 
@@ -13,10 +13,16 @@ Dài 1–2 phút, có đủ: một câu trả lời đúng, một câu ngoài ph
 
 Link video: <dán link Google Drive vào đây>
 
+## Bài nâng cao đã làm
+
+**C. Đo latency tự động.** `LatencyObserver` (`src/voice_agent/observers.py`) ghi mỗi lượt vào
+transcript; `voice-agent latency` in mean / p50 / p90. Logic tính toán thuần Python ở
+`src/voice_agent/latency.py`, test ở `tests/test_latency.py`.
+
 ## Khai báo sử dụng AI
 
 | Công cụ | Dùng cho phần nào |
 | --- | --- |
-| | |
+| Claude Code (Claude Opus 5.5) | Soạn `knowledge/faq.md` và `eval/questions.json`; viết code và test bài nâng cao C (`latency.py`, `observers.py`, lệnh `voice-agent latency`); thêm quy tắc chặn kết quả không liên quan vào system prompt; soạn phần mô tả trong `ARCHITECTURE.md` và `docs/EVALUATION.md` |
 
-Không dùng AI thì ghi "Không sử dụng".
+Số liệu latency, transcript và kết quả đánh giá bằng giọng nói do người nộp tự đo, không do AI tạo.
